@@ -1,0 +1,7 @@
+yfinance
+pandas
+numpy<2.4
+scikit-learn
+xgboost
+lightgbm
+tensorflow
